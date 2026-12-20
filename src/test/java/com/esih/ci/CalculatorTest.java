@@ -7,6 +7,6 @@ import org.junit.jupiter.api.Test;
 class CalculatorTest {
     @Test
     void addReturnsTheSum() {
-        assertEquals(5, new Calculator().add(2, 3));
+        assertEquals(6, new Calculator().add(2, 3));
     }
 }
